@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Ambe Fire & Eng. Works</title>
+    <!-- Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #1f2937;
+            color: #d1d5db;
+        }
+        .bg-fire-solutions {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1600x900/1e3a8a/FFFFFF?text=Fire+Fighters+in+Action');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card {
+            transition: all 0.3s ease-in-out;
+            border: 2px solid transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #ef4444;
+        }
+        .message-card {
+            background-color: #374151;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-start space-x-8">
+            <a href="#" class="flex items-center space-x-2">
+                <i class="fas fa-fire text-red-600 text-3xl transition duration-300 transform hover:scale-110"></i>
+                <span class="text-2xl font-bold text-gray-200">Jay Ambe Fire & Eng. Works</span>
+            </a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-400 hover:text-red-600 font-medium transition duration-300">About Us</a>
+                <a href="#services" class="text-gray-400 hover:text-red-600 font-medium transition duration-300">Services</a>
+                <a href="#extinguisher-guide" class="text-gray-400 hover:text-red-600 font-medium transition duration-300">Extinguisher Guide</a>
+                <a href="#contact" class="text-gray-400 hover:text-red-600 font-medium transition duration-300">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-gray-400 hover:text-red-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 shadow-inner pb-4">
+            <nav class="flex flex-col items-center space-y-2">
+                <a href="#about" class="text-gray-400 hover:text-red-600 font-medium py-2 w-full text-center">About Us</a>
+                <a href="#services" class="text-gray-400 hover:text-red-600 font-medium py-2 w-full text-center">Services</a>
+                <a href="#extinguisher-guide" class="text-gray-400 hover:text-red-600 font-medium py-2 w-full text-center">Extinguisher Guide</a>
+                <a href="#contact" class="text-gray-400 hover:text-red-600 font-medium py-2 w-full text-center">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-fire-solutions text-white py-24 md:py-48 flex items-center justify-center text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 drop-shadow-lg">
+                Your Safety, Our Commitment.
+            </h1>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-10 drop-shadow-md">
+                We provide comprehensive fire and engineering solutions to protect what matters most.
+            </p>
+            <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Get a Quote
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="container mx-auto px-6 py-16 md:py-24">
+        <div class="grid md:grid-cols-1 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-red-600">About Jay Ambe Fire & Eng. Works</h2>
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    Jay Ambe Fire & Eng. Works is a trusted provider of fire fighting and safety solutions with years of expertise in protecting homes, businesses, and industries. We specialize in the design, installation, and maintenance of advanced fire protection systems. Our team is committed to delivering reliable, cost-effective, and timely services—ensuring your safety is never compromised.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    We believe in building lasting relationships with our clients through integrity, professionalism, and excellence in service. With us, you can be confident that safety always comes first.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-gray-900 py-16 md:py-24">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-red-600">Our Core Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-800 rounded-2xl shadow-lg p-8">
+                    <i class="fas fa-bell text-red-600 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fire Alarm Safety Installation</h3>
+                    <p class="text-gray-300">
+                        Professional installation of fire alarm systems to ensure early detection and alert.
+                    </p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-800 rounded-2xl shadow-lg p-8">
+                    <i class="fas fa-route text-red-600 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fire Safety Mock Drill</h3>
+                    <p class="text-gray-300">
+                        Conducting realistic mock drills to prepare your team for emergencies.
+                    </p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-800 rounded-2xl shadow-lg p-8">
+                    <i class="fas fa-fire-extinguisher text-red-600 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fire Extinguisher Refill & Maintenance</h3>
+                    <p class="text-gray-300">
+                        Complete service for refilling, inspecting, and maintaining all types of extinguishers.
+                    </p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card bg-gray-800 rounded-2xl shadow-lg p-8">
+                    <i class="fas fa-truck-fire text-red-600 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fire Extinguisher Supplier</h3>
+                    <p class="text-gray-300">
+                        Supplying a wide range of certified fire extinguishers and safety equipment.
+                    </p>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="service-card bg-gray-800 rounded-2xl shadow-lg p-8">
+                    <i class="fas fa-handshake text-red-600 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Consultancy</h3>
+                    <p class="text-gray-300">
+                        Expert consultation to help you meet all fire safety regulations and standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fire Extinguisher Guide Section - New Section with Gemini API -->
+    <section id="extinguisher-guide" class="bg-gray-800 py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto bg-gray-900 rounded-2xl shadow-lg p-8 md:p-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-red-600">Find the Right Extinguisher ✨</h2>
+                <p class="text-gray-400 text-center mb-8">
+                    Describe your fire risk, and our AI assistant will recommend the best extinguisher for you.
+                </p>
+                <div class="space-y-6">
+                    <div>
+                        <label for="fire-risk-description" class="block text-sm font-medium text-gray-400">Describe the potential fire source or environment:</label>
+                        <textarea id="fire-risk-description" rows="4" class="mt-1 block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-red-500 focus:ring-red-500 transition duration-300"></textarea>
+                    </div>
+                    <div class="flex justify-center">
+                        <button id="get-recommendation-btn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                            Get Recommendation ✨
+                        </button>
+                    </div>
+                    <div id="loading-spinner" class="hidden text-center">
+                        <div class="animate-spin inline-block w-8 h-8 border-4 border-red-500 border-t-transparent rounded-full"></div>
+                        <p class="text-sm text-gray-400 mt-2">Thinking...</p>
+                    </div>
+                    <div id="recommendation-result" class="mt-8 p-6 bg-gray-800 rounded-xl hidden">
+                        <h3 class="text-xl font-bold mb-2 text-red-500">Our Recommendation:</h3>
+                        <p id="recommendation-text" class="text-gray-300 leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container mx-auto px-6 py-16 md:py-24">
+        <div class="max-w-3xl mx-auto bg-gray-900 rounded-2xl shadow-lg p-8 md:p-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-red-600">Contact Us</h2>
+            <p class="text-gray-400 text-center mb-8">
+                Let us know how we can help. Fill out the form below to get in touch.
+            </p>
+            <div class="text-center mb-8 p-4 bg-gray-800 rounded-xl">
+                <h3 class="text-xl font-semibold text-gray-200 mb-2">Or Contact Us Directly</h3>
+                <p class="text-gray-400">
+                    <span class="font-bold">Phone:</span> <a href="tel:+919819282449" class="text-red-500 hover:text-red-400 transition duration-300">+91 9819282449</a>
+                </p>
+                <p class="text-gray-400">
+                    <span class="font-bold">Phone:</span> <a href="tel:+919892522428" class="text-red-500 hover:text-red-400 transition duration-300">+91 9892522428</a>
+                </p>
+                <p class="text-gray-400">
+                    <span class="font-bold">Email:</span> <a href="mailto:jayambefire1@gmail.com" class="text-red-500 hover:text-red-400 transition duration-300">jayambefire1@gmail.com</a>
+                </p>
+            </div>
+            <!-- We will handle the form submission with JavaScript to prevent the redirect and show a message -->
+            <form id="contact-form" action="https://formspree.io/f/xqadjjqv" method="POST" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-400">Full Name</label>
+                    <input type="text" id="name" name="Full Name" required class="mt-1 block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-red-500 focus:ring-red-500 transition duration-300 text-gray-200">
+                </div>
+                <div>
+                    <label for="contact-no" class="block text-sm font-medium text-gray-400">Contact No.</label>
+                    <input type="tel" id="contact-no" name="Contact No" required class="mt-1 block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-red-500 focus:ring-red-500 transition duration-300 text-gray-200">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-400">Email Address</label>
+                    <input type="email" id="email" name="Email Address" required class="mt-1 block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-red-500 focus:ring-red-500 transition duration-300 text-gray-200">
+                </div>
+                <div>
+                    <label for="requirement" class="block text-sm font-medium text-gray-400">Your Requirement</label>
+                    <textarea id="requirement" name="Requirement" rows="4" required class="mt-1 block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-red-500 focus:ring-red-500 transition duration-300 text-gray-200"></textarea>
+                </div>
+                <div id="form-message-box" class="hidden p-4 rounded-md text-white font-medium text-center"></div>
+                <div class="flex justify-center">
+                    <button type="submit" id="submit-btn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Jay Ambe Fire & Eng. Works. All rights reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+
+        // New JavaScript for handling the form submission
+        const contactForm = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const formMessageBox = document.getElementById('form-message-box');
+        const loadingSpinner = document.getElementById('loading-spinner');
+
+        contactForm.addEventListener('submit', async (e) => {
+            // Prevent the default form submission (the redirect)
+            e.preventDefault();
+
+            // Show a loading state
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            formMessageBox.classList.add('hidden');
+
+            try {
+                const formData = new FormData(contactForm);
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    // Success!
+                    formMessageBox.textContent = 'Thank you! Your message has been sent successfully.';
+                    formMessageBox.classList.remove('hidden');
+                    formMessageBox.classList.add('bg-green-600');
+                    contactForm.reset(); // Clear the form fields
+                } else {
+                    // There was an error
+                    formMessageBox.textContent = 'Oops! There was an issue sending your message. Please try again later.';
+                    formMessageBox.classList.remove('hidden');
+                    formMessageBox.classList.add('bg-red-600');
+                }
+            } catch (error) {
+                // Network error
+                formMessageBox.textContent = 'An error occurred. Please check your internet connection and try again.';
+                formMessageBox.classList.remove('hidden');
+                formMessageBox.classList.add('bg-red-600');
+            } finally {
+                // Reset the button state
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Message';
+                submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+            }
+        });
+    </script>
+</body>
+</html>
